@@ -1,0 +1,11 @@
+@media (max-width: 1024px) {
+  form {
+    flex-wrap: wrap !important;
+  }
+  form > div {
+    flex: 1 1 100% !important;
+  }
+  form button {
+    width: 100% !important;
+  }
+}
